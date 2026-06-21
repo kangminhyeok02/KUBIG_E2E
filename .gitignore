@@ -1,0 +1,13 @@
+# 캐시/환경
+__pycache__/
+*.pyc
+.omc/
+.venv/
+.vscode/
+
+# 재현 가능한 output (parquet, pkl)
+output/*.parquet
+output/*.pkl
+
+# 낙뢰 원시 데이터 (대용량)
+강원도/낙뢰/
